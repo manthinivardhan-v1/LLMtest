@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "offline-sql-pipeline": {
+      "command": "uvicorn",
+      "args": ["app.main:app", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "/absolute/path/to/offline-sql-pipeline",
+      "env": {
+        "POSTGRES_HOST": "localhost",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_DB": "mydb",
+        "POSTGRES_USER": "postgres",
+        "POSTGRES_PASSWORD": "your_password_here",
+        "POSTGRES_SCHEMA": "public",
+        "OLLAMA_BASE_URL": "http://localhost:11434",
+        "DEFAULT_MODEL": "llama3"
+      }
+    }
+  }
+}
